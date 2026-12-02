@@ -146,3 +146,18 @@ body {
 .demo-button:hover {
     background: #B91C1C;
 }
+
+#formError {
+    color: #dc2626;
+    font-size: 14px;
+    white-space: pre-line;
+    margin-top: 12px;
+}
+
+.field-group small {
+    display: block;
+    color: #dc2626;
+    font-size: 13px;
+    margin-top: 5px;
+    min-height: 18px;
+}

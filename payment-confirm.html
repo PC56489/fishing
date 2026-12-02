@@ -74,29 +74,34 @@
                 <strong>NT$ 35</strong>
             </div>
 
-            <!-- 示範欄位：唯讀，不接受真實卡片資料 -->
             <div class="field-group">
-                <label>測試用卡號（請勿輸入真實卡號）</label>
-                <input class="demo-input" type="text" value="XXXX XXXX XXXX XXXX" readonly>
+                <label for="demoNumber">測試用卡號</label>
+                <input class="demo-input" type="text" id="demoNumber" placeholder="0000 0000 0000 0000" maxlength="19"
+                    autocomplete="off">
+                <small id="number-error"></small>
             </div>
 
             <div class="field-row">
-
                 <div class="field-group">
-                    <label>有效期限</label>
-                    <input class="demo-input" type="text" value="MM/YY" readonly>
+                    <label for="demoDate">有效期限</label>
+                    <input class="demo-input" type="text" id="demoDate" placeholder="MM/YY" maxlength="5"
+                        autocomplete="off">
+                    <small id="date-error"></small>
                 </div>
 
                 <div class="field-group">
-                    <label>安全碼</label>
-                    <input class="demo-input" type="text" value="000" readonly>
+                    <label for="demoCode">安全碼</label>
+                    <input class="demo-input" type="text" id="demoCode" placeholder="000" maxlength="3"
+                        autocomplete="off">
+                    <small id="code-error"></small>
                 </div>
-
             </div>
 
-            <button class="demo-button" type="button" onclick="alert('此頁面為課程 UI 模擬，未進行任何付款或資料傳送。')">
+            <button class="demo-button" type="button" id="submitBtn">
                 確認送出（模擬演練）
             </button>
+
+            <p id="formError" role="alert"></p>
 
         </section>
 
@@ -128,7 +133,7 @@
             <span>此為模擬網站，不適用於實際物流服務</span>
         </div>
     </footer>
-
+    <script src="script.js"></script>
 </body>
 
 </html>
