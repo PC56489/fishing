@@ -1,0 +1,47 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="160"
+     height="48"
+     viewBox="0 0 160 48">
+
+    <!-- 左側圓形 SL -->
+    <circle cx="24" cy="24" r="22" fill="#27272A"/>
+
+    <text x="24" y="26"
+          dominant-baseline="middle"
+          text-anchor="middle"
+          fill="#EF4444"
+          font-size="22"
+          font-weight="900"
+          font-style="italic"
+          letter-spacing="1">
+        SL
+    </text>
+
+    <!-- NOT -->
+    <text   x="60" y="16"
+            fill="#DC2626"
+            font-family="Arial, sans-serif"
+            font-size="13.6"
+            font-weight="1000"
+            font-style="italic">
+
+        STILL NOT
+    </text>
+
+    <!-- 分隔線 -->
+    <path d="M60 21 H146"
+          stroke="#27272A"
+          stroke-width="2"/>
+
+    <!-- EXPRESS -->
+    <text x="60" y="39"
+          fill="#27272A"
+          font-family="Arial, sans-serif"
+          font-size="15.2"
+          font-weight="800"
+          letter-spacing="1">
+        EXPRESS
+    </text>
+
+</svg>
