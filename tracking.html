@@ -7,6 +7,7 @@
     <title>Fishing HW Tracking</title>
     <link rel="stylesheet" href="CSS/tra-style.css">
 </head>
+
 <body>
     <header>
         <div class="brand">
@@ -18,58 +19,80 @@
         <span class="nav-item active">運單追蹤與處理</span>
         <span class="nav-item">服務支援</span>
     </nav>
-    <section class="tracking-status">
-        <div class="status-step completed">
-            <div class="status-circle">✓</div>
-            <span>已攬收</span>
+    <main>
+        <div class="tracking-layout">
+            <section class="tracking-status">
+                <div class="status-step completed">
+                    <div class="status-circle">✓</div>
+                    <span>已攬收</span>
+                </div>
+                <div class="status-step completed">
+                    <div class="status-circle">✓</div>
+                    <span>抵達目的國</span>
+                </div>
+                <div class="status-step wrong">
+                    <div class="status-circle">!</div>
+                    <span>海關扣留</span>
+                </div>
+                <div class="status-step waiting">
+                    <div class="status-circle">4</div>
+                    <span>派送中</span>
+                </div>
+            </section>
+            <section class="tracking-info">
+                <h2 class="tracking-info-title">包裹資訊</h2>
+                <strong>物流單號：</strong><span>SL-DEMO-202612</span><br>
+                <strong>收件人：</strong><span>○○○</span><br>
+                <strong>貨件狀態：</strong><span>待確認</span><br>
+                <strong>更新時間：</strong><span>2026/12/02 14:30</span><br>
+            </section>
         </div>
-        <div class="status-step completed">
-            <div class="status-circle">✓</div>
-            <span>抵達目的國</span>
-        </div>
-        <div class="status-step wrong">
-            <div class="status-circle">!</div>
-            <span>海關扣留</span>
-        </div>
-        <div class="status-step waiting">
-            <div class="status-circle">4</div>
-            <span>派送中</span>
-        </div>
-    </section>
-    <section class="tracking-info">
-        <h2 class="tracking-info-title">包裹資訊</h2>
-        <strong>物流單號：</strong><span>SL-DEMO-202612</span><br>
-        <strong>收件人：</strong><span>○○○</span><br>
-        <strong>貨件狀態：</strong><span>待確認</span><br>
-        <strong>更新時間：</strong><span>2026/12/02 14:30</span><br>
-    </section>
-    
-<footer>
-    <div class="footer-content">
-        <div class="footer-brand">
-            <img src="images/sl-logo.svg"
-                alt="Still Not Express Logo"
-                class="footer-logo">
-            <strong>STILL NOT EXPRESS</strong>
-            <p>跨境物流追蹤服務</p>
-        </div>
-        <div class="footer-links">
-            <div>
-                <strong>服務資訊</strong>
-                <p>運送服務</p>
-                <p>包裹查詢</p>
+        <section class="message-section">
+            <h2>1. 確認收件人聯絡資訊</h2>
+            <div class="input-group">
+                <label for="recipient-name">收件人姓名</label>
+                <input type="text" id="recipient-name" placeholder="請輸入姓名">
             </div>
-            <div>
-                <strong>客戶支援</strong>
-                <p>常見問題</p>
-                <p>聯絡我們</p>
+            <div class="input-group">
+                <label for="phone">手機號碼</label>
+                <input type="tel" id="phone" placeholder="09XX-XXX-XXX">
+            </div>
+            <h2>2. 補繳清關手續費</h2>
+            <div class="fee-info">
+                <span>海關文件處理與再配送費</span>
+                <strong>NT$ 35</strong>
+            </div>
+            <button type="button" class="next-button">
+                下一步：前往補繳確認
+            </button>
+        </section>
+    </main>
+    <footer>
+        <div class="footer-content">
+            <div class="footer-brand">
+                <img src="images/sl-logo.svg" alt="Still Not Express Logo" class="footer-logo">
+                <strong>STILL NOT EXPRESS</strong>
+                <p>跨境物流追蹤服務</p>
+            </div>
+            <div class="footer-links">
+                <div>
+                    <strong>服務資訊</strong>
+                    <p>運送服務</p>
+                    <p>包裹查詢</p>
+                </div>
+                <div>
+                    <strong>客戶支援</strong>
+                    <p>常見問題</p>
+                    <p>聯絡我們</p>
+                </div>
             </div>
         </div>
-    </div>
-    <div class="footer-bottom">
-        <span>© 2026 Still Not Express</span>
-        <span>課程作業展示｜非真實物流服務</span>
-    </div>
-</footer>
+        <div class="footer-bottom">
+            <span>© 2026 Still Not Express</span>
+            <span>課程作業展示｜非真實物流服務</span>
+            <span>此為模擬網站，不適用於實際物流服務</span>
+        </div>
+    </footer>
 </body>
+
 </html>

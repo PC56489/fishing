@@ -1,52 +1,61 @@
 * {
     box-sizing: border-box;
 }
-body{
+
+body {
     margin: 0;
     padding: 0;
     overflow-x: hidden;
 }
-header{
+
+header {
     width: 100%;
     min-height: 50px;
     padding: 5px 18px;
 }
-nav{
+
+nav {
     background: #222;
     display: flex;
     gap: 32px;
     padding: 16px 24px;
     justify-content: center;
 }
-.nav-item{
+
+.nav-item {
     position: relative;
     color: #888;
     font-size: 16px;
     padding-bottom: 8px;
     cursor: pointer;
 }
-.nav-item.active{
+
+.nav-item.active {
     color: #fff;
     font-weight: bold;
 }
-.brand{
+
+.brand {
     display: flex;
     align-items: center;
     gap: 10px;
 }
-.logo{
+
+.logo {
     display: block;
     width: 160px;
     height: auto;
 }
+
 .tracking-status {
     display: flex;
     flex-direction: column;
-    padding: 10px 10px;
+    padding: 15px 95px;
     align-items: center;
     background: white;
     margin-bottom: 0;
 }
+
 .status-step {
     display: flex;
     align-items: flex-start;
@@ -56,6 +65,7 @@ nav{
     font-size: 14px;
     width: 180px;
 }
+
 .status-circle {
     width: 30px;
     height: 30px;
@@ -67,6 +77,7 @@ nav{
     font-weight: bold;
     z-index: 1;
 }
+
 .status-step:not(:last-child)::after {
     content: "";
     position: absolute;
@@ -75,31 +86,36 @@ nav{
     height: 35px;
     border-left: 1px dashed #CCCCCC;
 }
+
 .status-step.completed .status-circle {
     background: #198754;
     color: white;
 }
+
 .status-step.wrong .status-circle {
     background: #DC2626;
     color: white;
 }
+
 .status-step.waiting .status-circle {
     background: #E9ECEF;
     color: #777777;
 }
+
 .tracking-info {
     width: 100%;
     box-sizing: border-box;
-    margin: 24px 0;
-    padding: 24px;
+    padding: 10px 24px 24px;
     background: white;
     border-radius: 12px;
-    text-align: center;
+    align-self: flex-start;
 }
+
 .tracking-info-title {
     margin-top: 0;
     margin-bottom: 20px;
 }
+
 footer {
     width: 100%;
     max-width: 100%;
@@ -111,6 +127,7 @@ footer {
     box-sizing: border-box;
     overflow-wrap: break-word;
 }
+
 .footer-logo {
     display: block;
     width: 160px;
@@ -118,6 +135,7 @@ footer {
     margin-bottom: 15px;
     background-color: white;
 }
+
 .footer-content {
     display: flex;
     justify-content: space-between;
@@ -126,12 +144,14 @@ footer {
     width: 100%;
     box-sizing: border-box;
 }
+
 .footer-links {
     display: flex;
     flex-wrap: wrap;
     gap: 30px;
     min-width: 0;
 }
+
 .footer-bottom {
     display: flex;
     justify-content: space-between;
@@ -139,4 +159,70 @@ footer {
     gap: 12px;
     width: 100%;
     box-sizing: border-box;
+}
+
+.tracking-layout {
+    display: flex;
+    align-items: flex-start;
+    width: 100%;
+    gap: 20px;
+}
+
+.tracking-layout .tracking-status,
+.tracking-layout .tracking-info {
+    flex: 1;
+    min-width: 0;
+    margin: 24px 0;
+    box-sizing: border-box;
+}
+
+.message-section {
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.message-section textarea {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 12px;
+    resize: vertical;
+    font-size: 15px;
+}
+
+.message-section button {
+    margin-top: 12px;
+    padding: 12px 30px;
+    cursor: pointer;
+}
+
+.input-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-bottom: 20px;
+}
+
+.input-group label {
+    font-weight: bold;
+    font-size: 15px;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #CED4DA;
+    border-radius: 6px;
+    font-size: 15px;
+    box-sizing: border-box;
+}
+
+.message-section {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 24px;
+}
+
+.message-section h2 {
+    margin-top: 0;
+    margin-bottom: 24px;
 }
