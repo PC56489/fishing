@@ -263,3 +263,10 @@ footer {
     height: 225px;
     margin: 24px 0;
 }
+
+.input-group small {
+    display: block;
+    color: #dc2626;
+    font-size: 12px;
+    margin-top: 5px;
+}

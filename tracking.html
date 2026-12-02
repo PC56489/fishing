@@ -62,13 +62,14 @@
             <div class="input-group">
                 <label for="phone">手機號碼</label>
                 <input type="tel" id="phone" placeholder="09XX-XXX-XXX">
+                <small id="phone-error"></small>
             </div>
             <h2>2. 補繳清關手續費</h2>
             <div class="fee-info">
                 <span>海關文件處理與再配送費</span>
                 <strong>NT$ 35</strong>
             </div>
-            <button type="button" class="next-button" onclick="location.href='payment-confirm.html'">
+            <button type="button" class="next-button" id="next-button">
                 下一步：前往補繳確認
             </button>
         </section>
@@ -99,6 +100,7 @@
             <span>此為模擬網站，不適用於實際物流服務</span>
         </div>
     </footer>
+    <script src="script.js"></script>
 </body>
 
 </html>
