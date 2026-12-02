@@ -6,6 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Fishing HW Tracking</title>
     <link rel="stylesheet" href="CSS/tra-style.css">
+    <link rel="stylesheet" href="CSS/pay-style.css">
 </head>
 
 <body>
@@ -19,6 +20,11 @@
         <span class="nav-item active">運單追蹤與處理</span>
         <span class="nav-item">服務支援</span>
     </nav>
+    <div class="notice">
+        <strong>包裹清關異常通知：</strong>
+        您的國際快遞因申報資訊不全暫停派送，
+        請確認收件資料並補繳小額處理費（NT$ 35）。
+    </div>
     <main>
         <div class="tracking-layout">
             <section class="tracking-status">
@@ -62,7 +68,7 @@
                 <span>海關文件處理與再配送費</span>
                 <strong>NT$ 35</strong>
             </div>
-            <button type="button" class="next-button">
+            <button type="button" class="next-button" onclick="location.href='payment-confirm.html'">
                 下一步：前往補繳確認
             </button>
         </section>

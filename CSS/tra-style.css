@@ -6,33 +6,14 @@ body {
     margin: 0;
     padding: 0;
     overflow-x: hidden;
+    background: #F1F5F9;
 }
 
+/* Header */
 header {
     width: 100%;
     min-height: 50px;
     padding: 5px 18px;
-}
-
-nav {
-    background: #222;
-    display: flex;
-    gap: 32px;
-    padding: 16px 24px;
-    justify-content: center;
-}
-
-.nav-item {
-    position: relative;
-    color: #888;
-    font-size: 16px;
-    padding-bottom: 8px;
-    cursor: pointer;
-}
-
-.nav-item.active {
-    color: #fff;
-    font-weight: bold;
 }
 
 .brand {
@@ -47,12 +28,54 @@ nav {
     height: auto;
 }
 
+/* Navigation */
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 32px;
+    padding: 16px 24px;
+    background: #222;
+}
+
+.nav-item {
+    position: relative;
+    padding-bottom: 8px;
+    color: #888;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.nav-item.active {
+    color: #fff;
+    font-weight: bold;
+}
+
+.tracking-layout {
+    display: flex;
+    align-items: stretch;
+    gap: 20px;
+    width: 100%;
+    padding: 0 24px;
+}
+
+.tracking-layout .tracking-status,
+.tracking-layout .tracking-info {
+    flex: 1;
+    min-width: 0;
+    min-height: 155px;
+    margin: 24px 0;
+    border: 1px solid #DDDDDD;
+    border-radius: 12px;
+    background: white;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+/* 貨態進度 */
 .tracking-status {
     display: flex;
     flex-direction: column;
-    padding: 15px 95px;
     align-items: center;
-    background: white;
+    padding: 15px 10px;
     margin-bottom: 0;
 }
 
@@ -61,28 +84,29 @@ nav {
     align-items: flex-start;
     gap: 12px;
     position: relative;
+    width: 180px;
     min-height: 50px;
     font-size: 14px;
-    width: 180px;
 }
 
 .status-circle {
+    display: flex;
+    align-items: center;
+    justify-content: center;
     width: 30px;
     height: 30px;
     min-width: 30px;
     border-radius: 50%;
-    display: flex;
-    align-items: center;
-    justify-content: center;
     font-weight: bold;
     z-index: 1;
+    user-select: none;
 }
 
 .status-step:not(:last-child)::after {
     content: "";
     position: absolute;
-    left: 14px;
     top: 30px;
+    left: 14px;
     height: 35px;
     border-left: 1px dashed #CCCCCC;
 }
@@ -102,13 +126,11 @@ nav {
     color: #777777;
 }
 
+/* 包裹資訊 */
 .tracking-info {
-    width: 100%;
-    box-sizing: border-box;
-    padding: 10px 24px 24px;
-    background: white;
-    border-radius: 12px;
     align-self: flex-start;
+    width: 100%;
+    padding: 25px 24px 24px;
 }
 
 .tracking-info-title {
@@ -116,15 +138,85 @@ nav {
     margin-bottom: 20px;
 }
 
+/* 收件資訊與補繳費用 */
+.message-section {
+    width: calc(100% - 48px);
+    margin: 0 24px 24px;
+    padding: 24px;
+    border: 1px solid #DDDDDD;
+    border-radius: 12px;
+    background: white;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.message-section h2 {
+    margin-top: 0;
+    margin-bottom: 24px;
+}
+
+.input-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-bottom: 20px;
+}
+
+.input-group label {
+    font-size: 15px;
+    font-weight: bold;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #CED4DA;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+.fee-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px;
+    margin-bottom: 20px;
+    border: 1px solid #DDDDDD;
+    border-radius: 8px;
+    background: #F8F8F8;
+}
+
+.fee-info strong {
+    color: #DC2626;
+    font-size: 20px;
+}
+
+.next-button {
+    width: 100%;
+    padding: 16px;
+    border: none;
+    border-radius: 7px;
+    background: #DC2626;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.message-section button {
+    margin-top: 12px;
+    padding: 12px 30px;
+    cursor: pointer;
+}
+
+/* Footer */
 footer {
     width: 100%;
     max-width: 100%;
     margin-top: 40px;
     padding: 35px 16px 20px;
+    border-top: 4px solid #DC2626;
     background: #111111;
     color: white;
-    border-top: 4px solid #DC2626;
-    box-sizing: border-box;
     overflow-wrap: break-word;
 }
 
@@ -142,7 +234,6 @@ footer {
     flex-wrap: wrap;
     gap: 20px;
     width: 100%;
-    box-sizing: border-box;
 }
 
 .footer-links {
@@ -158,71 +249,17 @@ footer {
     flex-wrap: wrap;
     gap: 12px;
     width: 100%;
-    box-sizing: border-box;
 }
 
+/* 上方左右卡片高度與頂部對齊 */
 .tracking-layout {
-    display: flex;
-    align-items: flex-start;
-    width: 100%;
-    gap: 20px;
+    align-items: stretch;
 }
 
 .tracking-layout .tracking-status,
 .tracking-layout .tracking-info {
-    flex: 1;
-    min-width: 0;
+    align-self: stretch;
+    min-height: 200px;
+    height: 225px;
     margin: 24px 0;
-    box-sizing: border-box;
-}
-
-.message-section {
-    width: 100%;
-    box-sizing: border-box;
-}
-
-.message-section textarea {
-    width: 100%;
-    box-sizing: border-box;
-    padding: 12px;
-    resize: vertical;
-    font-size: 15px;
-}
-
-.message-section button {
-    margin-top: 12px;
-    padding: 12px 30px;
-    cursor: pointer;
-}
-
-.input-group {
-    display: flex;
-    flex-direction: column;
-    gap: 8px;
-    margin-bottom: 20px;
-}
-
-.input-group label {
-    font-weight: bold;
-    font-size: 15px;
-}
-
-.input-group input {
-    width: 100%;
-    padding: 14px;
-    border: 1px solid #CED4DA;
-    border-radius: 6px;
-    font-size: 15px;
-    box-sizing: border-box;
-}
-
-.message-section {
-    width: 100%;
-    box-sizing: border-box;
-    padding: 24px;
-}
-
-.message-section h2 {
-    margin-top: 0;
-    margin-bottom: 24px;
 }

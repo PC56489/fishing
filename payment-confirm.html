@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>補繳費用確認 - Still Not Express</title>
+    <link rel="stylesheet" href="CSS/tra-style.css">
+    <link rel="stylesheet" href="CSS/pay-style.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="brand">
+            <img class="logo" src="images/sl-logo.svg" alt="Still Not Express">
+        </div>
+    </header>
+
+    <nav>
+        <span class="nav-item">運送</span>
+        <span class="nav-item active">運單追蹤與處理</span>
+        <span class="nav-item">服務支援</span>
+    </nav>
+
+    <div class="notice">
+        <strong>包裹清關異常通知：</strong>
+        您的國際快遞因申報資訊不全暫停派送，
+        請確認收件資料並補繳小額處理費（NT$ 35）。
+    </div>
+
+    <main class="confirm-container">
+
+        <!-- 物流進度 -->
+        <section class="tracking-card">
+
+            <div class="tracking-number">
+                <span>提單號碼</span>
+                <strong>SL-DEMO-202612</strong>
+            </div>
+
+            <div class="progress">
+
+                <div class="progress-step completed">
+                    <div class="circle">✓</div>
+                    <span>已攬收</span>
+                </div>
+
+                <div class="progress-step completed">
+                    <div class="circle">✓</div>
+                    <span>抵達目的國</span>
+                </div>
+
+                <div class="progress-step error">
+                    <div class="circle">!</div>
+                    <span>海關扣留</span>
+                </div>
+
+                <div class="progress-step">
+                    <div class="circle">4</div>
+                    <span>派送中</span>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- 費用確認 -->
+        <section class="payment-card">
+
+            <h2>2. 補繳清關手續費</h2>
+
+            <div class="fee-info">
+                <span>海關文件處理與再配送費</span>
+                <strong>NT$ 35</strong>
+            </div>
+
+            <!-- 示範欄位：唯讀，不接受真實卡片資料 -->
+            <div class="field-group">
+                <label>測試用卡號（請勿輸入真實卡號）</label>
+                <input class="demo-input" type="text" value="XXXX XXXX XXXX XXXX" readonly>
+            </div>
+
+            <div class="field-row">
+
+                <div class="field-group">
+                    <label>有效期限</label>
+                    <input class="demo-input" type="text" value="MM/YY" readonly>
+                </div>
+
+                <div class="field-group">
+                    <label>安全碼</label>
+                    <input class="demo-input" type="text" value="000" readonly>
+                </div>
+
+            </div>
+
+            <button class="demo-button" type="button" onclick="alert('此頁面為課程 UI 模擬，未進行任何付款或資料傳送。')">
+                確認送出（模擬演練）
+            </button>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-brand">
+                <img src="images/sl-logo.svg" alt="Still Not Express Logo" class="footer-logo">
+                <strong>STILL NOT EXPRESS</strong>
+                <p>跨境物流追蹤服務</p>
+            </div>
+            <div class="footer-links">
+                <div>
+                    <strong>服務資訊</strong>
+                    <p>運送服務</p>
+                    <p>包裹查詢</p>
+                </div>
+                <div>
+                    <strong>客戶支援</strong>
+                    <p>常見問題</p>
+                    <p>聯絡我們</p>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <span>© 2026 Still Not Express</span>
+            <span>課程作業展示｜非真實物流服務</span>
+            <span>此為模擬網站，不適用於實際物流服務</span>
+        </div>
+    </footer>
+
+</body>
+
+</html>
